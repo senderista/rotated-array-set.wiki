@@ -1,4 +1,4 @@
-The following are graphs taken from [the benchmark suite](https://github.com/senderista/sorted-vec/blob/master/benches/my_benchmark.rs), run on a packet.net x1.small.x86 bare metal instance.
+The following are graphs taken from [the benchmark suite](https://github.com/senderista/sorted-vec/blob/master/benches/my_benchmark.rs), run on a [Packet](https://www.packet.com/) [x1.small.x86](https://www.packet.com/cloud/servers/x1-small/) bare metal instance.
 
 ![Find_BTreeSet](https://github.com/senderista/sorted-vec/blob/master/img/Find_BTreeSet.svg)
 ![Find_Vec](https://github.com/senderista/sorted-vec/blob/master/img/Find_Vec.svg)
